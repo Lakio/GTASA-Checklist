@@ -2,11 +2,13 @@
 
 Checklist du 100 % de GTA San Andreas (PC) avec une carte interactive. Elle lit la progression directement dans le jeu.
 
+**[⬇ Télécharger GTASA_Checklist.exe](https://github.com/Lakio/GTASA-Checklist/releases/latest/download/GTASA_Checklist.exe)**. Toutes les versions sont sur la [page des releases](https://github.com/Lakio/GTASA-Checklist/releases). Le launcher [GTA Checklist](https://github.com/Lakio/GTA-Checklist-Launcher) peut aussi la télécharger et la mettre à jour.
+
 ## Lancer
 
 ### Version .exe (recommandée)
 
-`GTASA_Checklist.exe` est un fichier unique qui fonctionne sans installer Python. Place-le où tu veux et double-clique dessus. Le démarrage prend quelques secondes.
+[Télécharge `GTASA_Checklist.exe`](https://github.com/Lakio/GTASA-Checklist/releases/latest/download/GTASA_Checklist.exe) depuis la dernière release. C'est un fichier unique qui fonctionne sans installer Python. Place-le où tu veux et double-clique dessus. Le démarrage prend quelques secondes.
 
 Pour reconstruire l'exe à partir des sources, double-clique sur **`build_exe.bat`**. Le fichier est créé dans `dist\GTASA_Checklist.exe`.
 
